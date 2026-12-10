@@ -1,6 +1,6 @@
 ---
 title: "Graphic Designs"
-excerpt: "A collection of social media graphics designed for brands across home improvement, food & beverage, pet care, legal, wellness, and SaaS."
+excerpt: "A collection of social media graphics designed for brands across home improvement, food & beverage, pet care, legal, and wellness."
 layout: project
 date: 2026-12-10
 tags: [Graphic Design, Canva, Social Media]
@@ -12,7 +12,7 @@ This collection brings together graphic design work created for brands in a rang
 
 ## 🎨 Sample Graphic Designs
 
-Social media and email creatives for six brands:
+Social media creatives for five brands:
 
 | Industry | Brand | Platform | Format | Objective |
 |---|---|---|---|---|
@@ -21,7 +21,6 @@ Social media and email creatives for six brands:
 | Pet Care | Chewy | Instagram | Carousel | Engagement |
 | Legal | Snell & Wilmer | LinkedIn | Image | Traffic |
 | Health & Wellness | BrainBody Wellness Counseling | LinkedIn | Image | Educational |
-| SaaS | Vesigo Studios | Email | Image | Educational |
 
 <iframe src="/assets/files/Sample%20Graphic%20Designs.pdf" width="100%" height="600" style="border: 1px solid #ddd;"></iframe>
 
