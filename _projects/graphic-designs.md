@@ -1,12 +1,12 @@
 ---
-title: "Graphic Designs & Email Templates"
-excerpt: "A collection of social media graphics and a product email template designed for brands across home improvement, food & beverage, pet care, legal, wellness, and SaaS."
+title: "Graphic Designs"
+excerpt: "A collection of social media graphics designed for brands across home improvement, food & beverage, pet care, legal, wellness, and SaaS."
 layout: project
 date: 2026-12-10
-tags: [Graphic Design, Canva, Email Marketing, Social Media]
+tags: [Graphic Design, Canva, Social Media]
 ---
 
-This collection brings together graphic design and email work created for brands in a range of industries. Each piece pairs visuals with platform-specific copy, SEO keywords, a clear objective, and the KPIs used to measure success.
+This collection brings together graphic design work created for brands in a range of industries. Each piece pairs visuals with platform-specific copy, SEO keywords, a clear objective, and the KPIs used to measure success.
 
 ---
 
