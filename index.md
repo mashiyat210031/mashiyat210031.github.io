@@ -48,7 +48,7 @@ Below are some of the featured mock projects where I applied my skills in digita
   [📬 View Full Project](https://mashiyat210031.github.io/projects/email-campaign/)
 
 - **🎨 Graphic Designs**  
-  Social media graphics for brands across home improvement, food & beverage, pet care, legal, wellness, and SaaS.  
+  Social media graphics for brands across home improvement, food & beverage, pet care, legal, and wellness.  
   [🖼️ View Full Project](/projects/graphic-designs/)
 
 ---
