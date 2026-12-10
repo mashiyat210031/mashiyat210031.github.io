@@ -47,8 +47,8 @@ Below are some of the featured mock projects where I applied my skills in digita
   HTML-based abandoned cart email for an e-commerce brand, showcasing personalization, urgency-driven copy, and clean design.  
   [📬 View Full Project](https://mashiyat210031.github.io/projects/email-campaign/)
 
-- **🎨 Graphic Designs & Email Templates**  
-  Social media graphics and a product email template for brands across home improvement, food & beverage, pet care, legal, wellness, and SaaS.  
+- **🎨 Graphic Designs**  
+  Social media graphics for brands across home improvement, food & beverage, pet care, legal, wellness, and SaaS.  
   [🖼️ View Full Project](/projects/graphic-designs/)
 
 ---
